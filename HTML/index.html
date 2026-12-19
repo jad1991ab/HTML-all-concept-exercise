@@ -103,36 +103,34 @@
     />
 
     <!-- meta icons -->
-    <div>
-      <!-- Classic Favicon: used in most browsers -->
-      <link
-        rel="icon"
-        href="https://img.icons8.com/?size=100&id=qK1R0aPuDgcg&format=png&color=000000"
-        type="image/x-icon"
-      />
+    <!-- Classic Favicon: used in most browsers -->
+    <link
+      rel="icon"
+      href="https://img.icons8.com/?size=100&id=qK1R0aPuDgcg&format=png&color=000000"
+      type="image/x-icon"
+    />
 
-      <!-- Apple Touch Icon: for Apple devices -->
-      <link
-        rel="apple-touch-icon"
-        sizes="180x180"
-        href="https://img.icons8.com/?size=100&id=qK1R0aPuDgcg&format=png&color=000000"
-      />
+    <!-- Apple Touch Icon: for Apple devices -->
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="https://img.icons8.com/?size=100&id=qK1R0aPuDgcg&format=png&color=000000"
+    />
 
-      <!-- Android Touch Icon: for Android devices -->
-      <link
-        rel="icon"
-        type="image/png"
-        sizes="192x192"
-        href="https://img.icons8.com/?size=100&id=qK1R0aPuDgcg&format=png&color=000000"
-      />
+    <!-- Android Touch Icon: for Android devices -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="192x192"
+      href="https://img.icons8.com/?size=100&id=qK1R0aPuDgcg&format=png&color=000000"
+    />
 
-      <!-- SVG Favicon: scalable for various display devices -->
-      <link
-        rel="icon"
-        href="https://img.icons8.com/?size=100&id=qK1R0aPuDgcg&format=png&color=000000"
-        type="image/svg+xml"
-      />
-    </div>
+    <!-- SVG Favicon: scalable for various display devices -->
+    <link
+      rel="icon"
+      href="https://img.icons8.com/?size=100&id=qK1R0aPuDgcg&format=png&color=000000"
+      type="image/svg+xml"
+    />
 
     <!-- link to external CSS -->
     <link rel="stylesheet" href="style.css" />
@@ -378,7 +376,6 @@
 
         <!-- Heading types -->
         <div>
-          <h1>Heading 1</h1>
           <h2>Heading 2</h2>
           <h3>Heading 3</h3>
           <h4>Heading 4</h4>
@@ -447,7 +444,6 @@ This is a pre formatted paragraph.
           <dialog open>This is an HTML dialog element.</dialog>
           <br />
           <br />
-          <br />
         </section>
 
         <!-- =========================
@@ -485,7 +481,7 @@ This is a pre formatted paragraph.
             SEMANTIC HTML best for browsers and search engines and maintenance
             (header, nav,article, mail)
             ========================= -->
-        <section id="content">
+        <section id="content1">
           <h3>Semantic HTML:</h3>
 
           <dfn title="best for browsers and search engines and maintenance"
@@ -816,7 +812,7 @@ This is a pre formatted paragraph.
           >
         </div>
         <!-- right section div -->
-        <div id="content" style="width: 70%; margin-left: 20px">
+        <div id="content2" style="width: 70%; margin-left: 20px">
           <h2 align="center" style="color: red">Short Story Section</h2>
 
           <!-- this iframe will show the pages content -->
@@ -832,7 +828,10 @@ This is a pre formatted paragraph.
         <!-- Ping attribute to make analysis easier and trackable useful for advertising -->
         <h4>Ping Attribute</h4>
         <p>
-          <a href="page1.html" target="contentFrame" ping="ping1"
+          <a
+            href="page1.html"
+            target="contentFrame"
+            ping="https://example.com/track-click"
             >Tracking this link using ping attribute</a
           >
         </p>
@@ -1047,7 +1046,7 @@ This is a pre formatted paragraph.
 
               <input
                 type="text"
-                id="name"
+                id="name1"
                 name="username"
                 placeholder="Enter your name"
                 required
@@ -1083,7 +1082,7 @@ This is a pre formatted paragraph.
                 name="password"
                 minlength="8"
                 required
-                title="must be at least 12 characters long"
+                title="must be at least 8 characters long"
                 placeholder="********"
               />
               <br /><br />
@@ -1109,7 +1108,7 @@ This is a pre formatted paragraph.
               <input
                 type="tel"
                 id="Phone"
-                placeholder="ex:+20102354"
+                placeholder="ex:0102354123"
                 pattern="[0-9]{10}"
                 required
                 title="Phone number must be 10 digits"
@@ -1336,7 +1335,7 @@ This is a pre formatted paragraph.
         <!-- Form with application/x-www-form-urlencoded -->
         <form action="/submit" method="post">
           <label for="name">Name:</label>
-          <input type="text" id="name" name="name" />
+          <input type="text" id="name2" name="name" />
           <button type="submit">Submit</button>
         </form>
         <br />
@@ -1516,7 +1515,7 @@ This is a pre formatted paragraph.
             poster="https://images.unsplash.com/photo-1780963135009-af9baa72e035?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
           >
             <track
-              src="assets/video/video1.mp4"
+              src="assets/video/video1.vtt"
               kind="subtitles"
               srclang="en"
               label="English"
